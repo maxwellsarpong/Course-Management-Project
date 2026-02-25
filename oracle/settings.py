@@ -1,3 +1,4 @@
+import os
 """
 Django settings for oracle project.
 
@@ -20,7 +21,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/4.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-lt7j&vaotdk(vc)86o(x#rv^#8bk1mgd*%*_)0!f3b#x*++mdo'
+SECRET_KEY = os.environ.get('SECRET_OR_PASSWORD', 'REPLACE_ME')
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
